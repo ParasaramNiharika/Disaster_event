@@ -275,13 +275,9 @@ if submitted:
             "estimated_economic_loss_usd": estimated_economic_loss_usd,
             "response_time_hours": response_time_hours,
             "aid_provided": aid_provided,
-            "infrastructure_damage_index": infrastructure_damage_index,
-
-            # Date features
-            "event_year": event_date.year,
-            "event_month": event_date.month,
-            "event_dayofweek": event_date.weekday()
-        }
+            "infrastructure_damage_index": infrastructure_damage_index,}
+ 
+            
 
         input_df = pd.DataFrame([input_data])
 
