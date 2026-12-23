@@ -189,9 +189,7 @@ with st.form("disaster_form"):
             value="Hyderabad"
         )
 
-        event_date = st.date_input(
-            "Disaster Event Date"
-        )
+        
 
         latitude = st.number_input(
             "Latitude",
